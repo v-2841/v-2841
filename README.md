@@ -57,19 +57,20 @@ Turns a Samsung Health export into one self-describing JSON file a doctor can ac
 
 <!-- STATS:START -->
 ```text
-Python       ██████████████████░░░░░░ 76.7%
-TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░  8.7%
-Kotlin       ██░░░░░░░░░░░░░░░░░░░░░░  7.7%
-Shell        █░░░░░░░░░░░░░░░░░░░░░░░  2.4%
-JavaScript   ░░░░░░░░░░░░░░░░░░░░░░░░  2.0%
-C            ░░░░░░░░░░░░░░░░░░░░░░░░  1.6%
-last public push   24 Nov 2026
+Python       █████████████████░░░░░░░ 69.7%
+Kotlin       ████░░░░░░░░░░░░░░░░░░░░ 16.0%
+TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░  7.8%
+Shell        █░░░░░░░░░░░░░░░░░░░░░░░  2.2%
+JavaScript   ░░░░░░░░░░░░░░░░░░░░░░░░  1.8%
+C            ░░░░░░░░░░░░░░░░░░░░░░░░  1.8%
+last public push   7 Dec 2026
 ```
 <!-- STATS:END -->
 
 <!-- ACTIVITY:START -->
 | repository | latest commit | |
 |---|---|---|
+| [cryptopass](https://github.com/v-2841/cryptopass) | Publish an F-Droid repository on GitHub Pages | 7 Dec 2026 |
 | [shells](https://github.com/v-2841/shells) | Add per-addon Caddy updates and harden recovery | 24 Nov 2026 |
 | [electronic-components](https://github.com/v-2841/electronic-components) | Add photo upload by URL, fix review findings | 20 Nov 2026 |
 <!-- ACTIVITY:END -->

@@ -70,7 +70,7 @@ last public push   11 Dec 2026
 <!-- ACTIVITY:START -->
 | repository | latest commit | |
 |---|---|---|
-| [AODLed](https://github.com/7Ds7/AODLed) | chore: section headers on the settings' own left edge (#20) | 12 Dec 2026 |
+| [AODLed](https://github.com/7Ds7/AODLed) | feat: optional see-through cover, so the light is drawn over the syst… | 14 Dec 2026 |
 | [cryptopass](https://github.com/v-2841/cryptopass) | Draw the code cursor as a line; a tap puts it after the character | 11 Dec 2026 |
 | [shells](https://github.com/v-2841/shells) | Add per-addon Caddy updates and harden recovery | 24 Nov 2026 |
 <!-- ACTIVITY:END -->

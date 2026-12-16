@@ -57,11 +57,11 @@ Turns a Samsung Health export into one self-describing JSON file a doctor can ac
 
 <!-- STATS:START -->
 ```text
-Python       █████████████████░░░░░░░ 69.0%
-Kotlin       ████░░░░░░░░░░░░░░░░░░░░ 16.4%
-TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░  8.0%
-Shell        █░░░░░░░░░░░░░░░░░░░░░░░  2.1%
-JavaScript   ░░░░░░░░░░░░░░░░░░░░░░░░  1.9%
+Python       █████████████████░░░░░░░ 69.8%
+Kotlin       ████░░░░░░░░░░░░░░░░░░░░ 16.0%
+TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░  7.8%
+Shell        █░░░░░░░░░░░░░░░░░░░░░░░  2.2%
+JavaScript   ░░░░░░░░░░░░░░░░░░░░░░░░  1.8%
 C            ░░░░░░░░░░░░░░░░░░░░░░░░  1.8%
 last public push   11 Dec 2026
 ```

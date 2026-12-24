@@ -57,13 +57,13 @@ Turns a Samsung Health export into one self-describing JSON file a doctor can ac
 
 <!-- STATS:START -->
 ```text
-Python       █████████████████░░░░░░░ 70.7%
-Kotlin       ████░░░░░░░░░░░░░░░░░░░░ 15.0%
+Python       █████████████████░░░░░░░ 70.8%
+Kotlin       ████░░░░░░░░░░░░░░░░░░░░ 14.9%
 TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░  7.3%
-JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░  2.5%
-Shell        ░░░░░░░░░░░░░░░░░░░░░░░░  2.1%
+JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░  2.7%
+Shell        ░░░░░░░░░░░░░░░░░░░░░░░░  2.0%
 C            ░░░░░░░░░░░░░░░░░░░░░░░░  1.7%
-last public push   23 Dec 2026
+last public push   24 Dec 2026
 ```
 <!-- STATS:END -->
 
@@ -71,7 +71,7 @@ last public push   23 Dec 2026
 | repository | latest commit | |
 |---|---|---|
 | [django-tailwind-cli](https://github.com/django-commons/django-tailwind-cli) | feat(config): accept a release line in TAILWIND\_CLI\_VERSION | 23 Dec 2026 |
-| [daystat](https://github.com/v-2841/daystat) | Add filters and date navigation to the admin | 23 Dec 2026 |
+| [daystat](https://github.com/v-2841/daystat) | Let a chart start moving after the page has appeared and its first fr… | 24 Dec 2026 |
 | [AODLed](https://github.com/7Ds7/AODLed) | feat: optional see-through cover, so the light is drawn over the syst… | 14 Dec 2026 |
 | [cryptopass](https://github.com/v-2841/cryptopass) | Draw the code cursor as a line; a tap puts it after the character | 11 Dec 2026 |
 <!-- ACTIVITY:END -->

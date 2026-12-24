@@ -70,6 +70,8 @@ last public push   23 Dec 2026
 <!-- ACTIVITY:START -->
 | repository | latest commit | |
 |---|---|---|
+| [django-tailwind-cli](https://github.com/django-commons/django-tailwind-cli) | feat(config): accept a release line in TAILWIND\_CLI\_VERSION | 23 Dec 2026 |
+| [daystat](https://github.com/v-2841/daystat) | Add filters and date navigation to the admin | 23 Dec 2026 |
 | [AODLed](https://github.com/7Ds7/AODLed) | feat: optional see-through cover, so the light is drawn over the syst… | 14 Dec 2026 |
 | [cryptopass](https://github.com/v-2841/cryptopass) | Draw the code cursor as a line; a tap puts it after the character | 11 Dec 2026 |
 <!-- ACTIVITY:END -->

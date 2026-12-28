@@ -4,7 +4,7 @@ I build the whole path a request takes: the **Django / FastAPI** service that an
 
 Off the clock the scale drops and the standard doesn't: firmware that has to stay alive in 38 KB of heap, a C parser for a lab chromatograph, an Android app that watches my servers.
 
-[**Telegram**](https://t.me/vita2841) · [**rosselsprung2841@gmail.com**](mailto:rosselsprung2841@gmail.com)
+[**Telegram**](https://t.me/vita2841) · [**pavva2841@gmail.com**](mailto:pavva2841@gmail.com)
 
 ### Now
 

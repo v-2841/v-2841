@@ -57,22 +57,23 @@ Turns a Samsung Health export into one self-describing JSON file a doctor can ac
 
 <!-- STATS:START -->
 ```text
-Python       █████████████████░░░░░░░ 70.8%
-Kotlin       ████░░░░░░░░░░░░░░░░░░░░ 14.9%
-TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░  7.3%
-JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░  2.7%
+Python       █████████████████░░░░░░░ 69.4%
+Kotlin       ████░░░░░░░░░░░░░░░░░░░░ 14.6%
+TypeScript   ██░░░░░░░░░░░░░░░░░░░░░░  9.0%
+JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░  2.6%
 Shell        ░░░░░░░░░░░░░░░░░░░░░░░░  2.0%
-C            ░░░░░░░░░░░░░░░░░░░░░░░░  1.7%
-last public push   28 Dec 2026
+C            ░░░░░░░░░░░░░░░░░░░░░░░░  1.6%
+last public push   29 Dec 2026
 ```
 <!-- STATS:END -->
 
 <!-- ACTIVITY:START -->
 | repository | latest commit | |
 |---|---|---|
+| [game-buzzer](https://github.com/v-2841/game-buzzer) | Hide the TV scoreboard links from the interface | 29 Dec 2026 |
+| [WaySwitch](https://github.com/Wetoshkin/WaySwitch) | fix: устранение дублирования текста в адресной строке Dolphin | 27 Dec 2026 |
 | [django-tailwind-cli](https://github.com/django-commons/django-tailwind-cli) | feat(config): accept a release line in TAILWIND\_CLI\_VERSION | 23 Dec 2026 |
 | [daystat](https://github.com/v-2841/daystat) | Let a chart start moving after the page has appeared and its first fr… | 24 Dec 2026 |
-| [AODLed](https://github.com/7Ds7/AODLed) | feat: optional see-through cover, so the light is drawn over the syst… | 14 Dec 2026 |
 <!-- ACTIVITY:END -->
 
 <picture>

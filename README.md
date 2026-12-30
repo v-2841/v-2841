@@ -63,7 +63,7 @@ TypeScript   ██░░░░░░░░░░░░░░░░░░░░�
 JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░  2.6%
 Shell        ░░░░░░░░░░░░░░░░░░░░░░░░  2.0%
 C            ░░░░░░░░░░░░░░░░░░░░░░░░  1.6%
-last public push   29 Dec 2026
+last public push   30 Dec 2026
 ```
 <!-- STATS:END -->
 
@@ -73,7 +73,7 @@ last public push   29 Dec 2026
 | [game-buzzer](https://github.com/v-2841/game-buzzer) | Hide the TV scoreboard links from the interface | 29 Dec 2026 |
 | [WaySwitch](https://github.com/Wetoshkin/WaySwitch) | fix: устранение дублирования текста в адресной строке Dolphin | 27 Dec 2026 |
 | [django-tailwind-cli](https://github.com/django-commons/django-tailwind-cli) | feat(config): accept a release line in TAILWIND\_CLI\_VERSION | 23 Dec 2026 |
-| [daystat](https://github.com/v-2841/daystat) | Let a chart start moving after the page has appeared and its first fr… | 24 Dec 2026 |
+| [daystat](https://github.com/v-2841/daystat) | Merge pull request #2 from v-2841/dependabot/pip/poetry-update-153018… | 30 Dec 2026 |
 <!-- ACTIVITY:END -->
 
 <picture>
